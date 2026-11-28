@@ -1,5 +1,5 @@
 {
-  "stand": "28.11.2026, 15:07:04 Uhr",
+  "stand": "28.11.2026, 16:07:05 Uhr",
   "spiele": [
     {
       "kennung": "02TNOBFJT0000000VS5489BTVV0LE4BT",
@@ -1749,8 +1749,8 @@
       "altersklasse": "Herren",
       "heim": "Radebeuler BC",
       "gast": "SV Chemie Dohna",
-      "ergebnis": "5:0",
-      "status": "live",
+      "ergebnis": "-:-",
+      "status": "scheduled",
       "hinweis": "",
       "spielort": "Weinbergstadion",
       "wettbewerb": "Landesklasse",
