@@ -1,5 +1,5 @@
 {
-  "stand": "28.11.2026, 14:07:09 Uhr",
+  "stand": "28.11.2026, 15:07:04 Uhr",
   "spiele": [
     {
       "kennung": "02TNOBFJT0000000VS5489BTVV0LE4BT",
@@ -1749,7 +1749,7 @@
       "altersklasse": "Herren",
       "heim": "Radebeuler BC",
       "gast": "SV Chemie Dohna",
-      "ergebnis": "1:0",
+      "ergebnis": "5:0",
       "status": "live",
       "hinweis": "",
       "spielort": "Weinbergstadion",
@@ -1780,8 +1780,8 @@
       "heim": "BSV 68 Sebnitz",
       "gast": "SpG LSV Gorknitz 61 / SV Chemie Dohna",
       "ergebnis": "-:-",
-      "status": "scheduled",
-      "hinweis": "",
+      "status": "cancelled",
+      "hinweis": "Ausfall",
       "spielort": "Waldstadion Kunstrasen",
       "wettbewerb": "Kreisoberliga",
       "spielart": "ME"
