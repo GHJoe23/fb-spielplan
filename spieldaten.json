@@ -1,5 +1,5 @@
 {
-  "stand": "5.12.2026, 13:07:05 Uhr",
+  "stand": "5.12.2026, 14:07:05 Uhr",
   "spiele": [
     {
       "kennung": "02TNOBFJT0000000VS5489BTVV0LE4BT",
@@ -1855,7 +1855,7 @@
       "heim": "SV Chemie Dohna 2.",
       "gast": "SV Pesterwitz 2.",
       "ergebnis": "3:1",
-      "status": "live",
+      "status": "acknowledged",
       "hinweis": "",
       "spielort": "Stadion Dohna Kunstrasen",
       "wettbewerb": "2.Kreisliga (B)",
