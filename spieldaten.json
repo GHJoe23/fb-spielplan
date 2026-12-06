@@ -1,5 +1,5 @@
 {
-  "stand": "6.12.2026, 15:07:06 Uhr",
+  "stand": "6.12.2026, 16:07:07 Uhr",
   "spiele": [
     {
       "kennung": "02TNOBFJT0000000VS5489BTVV0LE4BT",
@@ -1870,7 +1870,7 @@
       "heim": "SV Chemie Dohna",
       "gast": "FSG Wacker 90 Dresden-Leuben",
       "ergebnis": "1:2",
-      "status": "live",
+      "status": "acknowledged",
       "hinweis": "",
       "spielort": "Stadion Dohna Rasenplatz",
       "wettbewerb": "Landesklasse",
@@ -1899,8 +1899,8 @@
       "altersklasse": "A-Junioren",
       "heim": "SpG LSV Gorknitz 61 / SV Chemie Dohna",
       "gast": "SpG SG Empor Possendorf / SV Bannewitz",
-      "ergebnis": "1:6",
-      "status": "live",
+      "ergebnis": "1:13",
+      "status": "acknowledged",
       "hinweis": "",
       "spielort": "Sportplatz Gorknitz",
       "wettbewerb": "Kreisoberliga",
