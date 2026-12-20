@@ -1,5 +1,5 @@
 {
-  "stand": "7.12.2026, 20:00:09 Uhr",
+  "stand": "20.12.2026, 08:00:27 Uhr",
   "spiele": [
     {
       "kennung": "02TNOBFJT0000000VS5489BTVV0LE4BT",
@@ -688,21 +688,6 @@
       "status": "acknowledged",
       "hinweis": "",
       "spielort": "Stadion Dohna Rasenplatz",
-      "wettbewerb": "Kreisoberliga",
-      "spielart": "ME"
-    },
-    {
-      "kennung": "031IGIVHH8000000VS5489BTVSRD0UH9",
-      "datumISO": "2026-09-12",
-      "wochentag": "Sa",
-      "uhrzeit": "11:00",
-      "altersklasse": "A-Junioren",
-      "heim": "9NWM SpG Hohnsteiner SV/SG Traktor Reinhardtsdorf/ FSV 1924 Bad Schandau",
-      "gast": "SpG LSV Gorknitz 61 / SV Chemie Dohna",
-      "ergebnis": "14.11.2026 11:00",
-      "status": "acknowledged",
-      "hinweis": "",
-      "spielort": "",
       "wettbewerb": "Kreisoberliga",
       "spielart": "ME"
     },
@@ -1427,21 +1412,6 @@
       "spielart": "ME"
     },
     {
-      "kennung": "031IFTP6S0000000VS5489BTVSRD0UH9",
-      "datumISO": "2026-11-08",
-      "wochentag": "So",
-      "uhrzeit": "10:00",
-      "altersklasse": "C-Junioren",
-      "heim": "SV Pesterwitz 2.",
-      "gast": "SV Chemie Dohna",
-      "ergebnis": "13.11.2026 19:00",
-      "status": "acknowledged",
-      "hinweis": "",
-      "spielort": "",
-      "wettbewerb": "Kreisoberliga",
-      "spielart": "ME"
-    },
-    {
       "kennung": "031IGIVGGK000000VS5489BTVSRD0UH9",
       "datumISO": "2026-11-08",
       "wochentag": "So",
@@ -1469,6 +1439,36 @@
       "hinweis": "",
       "spielort": "Stadion Dohna Rasenplatz",
       "wettbewerb": "Landesklasse",
+      "spielart": "ME"
+    },
+    {
+      "kennung": "031IFTP6S0000000VS5489BTVSRD0UH9",
+      "datumISO": "2026-11-13",
+      "wochentag": "Fr",
+      "uhrzeit": "19:00",
+      "altersklasse": "C-Junioren",
+      "heim": "SV Pesterwitz 2.",
+      "gast": "SV Chemie Dohna",
+      "ergebnis": "2:0",
+      "status": "acknowledged",
+      "hinweis": "",
+      "spielort": "SpA Pesterwitz Kunstrasen",
+      "wettbewerb": "Kreisoberliga",
+      "spielart": "ME"
+    },
+    {
+      "kennung": "031IGIVHH8000000VS5489BTVSRD0UH9",
+      "datumISO": "2026-11-14",
+      "wochentag": "Sa",
+      "uhrzeit": "11:00",
+      "altersklasse": "A-Junioren",
+      "heim": "9NWM SpG Hohnsteiner SV/SG Traktor Reinhardtsdorf/ FSV 1924 Bad Schandau",
+      "gast": "SpG LSV Gorknitz 61 / SV Chemie Dohna",
+      "ergebnis": "19:3",
+      "status": "acknowledged",
+      "hinweis": "",
+      "spielort": "Sportplatz Bad Schandau",
+      "wettbewerb": "Kreisoberliga",
       "spielart": "ME"
     },
     {
@@ -1899,8 +1899,8 @@
       "altersklasse": "G-Junioren",
       "heim": "SV Bannewitz - Kinderfestival",
       "gast": "SV Chemie Dohna U7",
-      "ergebnis": "-:-",
-      "status": "scheduled",
+      "ergebnis": "o.E.",
+      "status": "acknowledged",
       "hinweis": "",
       "spielort": "",
       "wettbewerb": "Vereinsturnier",
@@ -1914,8 +1914,8 @@
       "altersklasse": "Herren",
       "heim": "SV Chemie Dohna",
       "gast": "Heidenauer SV",
-      "ergebnis": "-:-",
-      "status": "scheduled",
+      "ergebnis": "4:1",
+      "status": "acknowledged",
       "hinweis": "",
       "spielort": "Stadion Dohna Rasenplatz",
       "wettbewerb": "Landesklasse",
@@ -1997,6 +1997,21 @@
       "spielart": "HM"
     },
     {
+      "kennung": "0331AJRKBS000000VS5489BUVVBS2TP8",
+      "datumISO": "2027-01-23",
+      "wochentag": "Sa",
+      "uhrzeit": "13:00",
+      "altersklasse": "Herren",
+      "heim": "SV Chemie Dohna",
+      "gast": "Königswarthaer SV",
+      "ergebnis": "-:-",
+      "status": "scheduled",
+      "hinweis": "",
+      "spielort": "Stadion Dohna Rasenplatz",
+      "wettbewerb": "Landesfreundschaftsspiele",
+      "spielart": "FS"
+    },
+    {
       "kennung": "032SABLD74000000VS5489BUVSA3K24A",
       "datumISO": "2027-01-30",
       "wochentag": "Sa",
@@ -2008,6 +2023,36 @@
       "status": "scheduled",
       "hinweis": "",
       "spielort": "SpA Cossebaude Kunstrasen",
+      "wettbewerb": "Kreisfreundschaftsspiele",
+      "spielart": "FS"
+    },
+    {
+      "kennung": "0331AJDPPS000000VS5489BUVVBS2TP8",
+      "datumISO": "2027-02-06",
+      "wochentag": "Sa",
+      "uhrzeit": "11:00",
+      "altersklasse": "Herren",
+      "heim": "SV Chemie Dohna 2.",
+      "gast": "SV Eintracht Strehlen 2 (FC KAMA)",
+      "ergebnis": "-:-",
+      "status": "scheduled",
+      "hinweis": "",
+      "spielort": "Stadion Dohna Kunstrasen",
+      "wettbewerb": "Kreisfreundschaftsspiele",
+      "spielart": "FS"
+    },
+    {
+      "kennung": "0330N0KI60000000VS5489BUVVBS2TP8",
+      "datumISO": "2027-02-06",
+      "wochentag": "Sa",
+      "uhrzeit": "13:30",
+      "altersklasse": "Herren",
+      "heim": "BSV 68 Sebnitz",
+      "gast": "SV Chemie Dohna",
+      "ergebnis": "-:-",
+      "status": "scheduled",
+      "hinweis": "",
+      "spielort": "Waldstadion Kunstrasen",
       "wettbewerb": "Kreisfreundschaftsspiele",
       "spielart": "FS"
     },
@@ -2040,6 +2085,21 @@
       "spielort": "Sportplatz Wurgwitz",
       "wettbewerb": "Kreisfreundschaftsspiele",
       "spielart": "FS"
+    },
+    {
+      "kennung": "031IGIVG38000000VS5489BTVSRD0UH9",
+      "datumISO": "2027-02-21",
+      "wochentag": "So",
+      "uhrzeit": "13:00",
+      "altersklasse": "A-Junioren",
+      "heim": "BSV 68 Sebnitz",
+      "gast": "SpG LSV Gorknitz 61 / SV Chemie Dohna",
+      "ergebnis": "-:-",
+      "status": "scheduled",
+      "hinweis": "",
+      "spielort": "Waldstadion Kunstrasen",
+      "wettbewerb": "Kreisoberliga",
+      "spielart": "ME"
     },
     {
       "kennung": "031I2POH5K000000VS5489BTVSRD0UH9",
@@ -2203,21 +2263,6 @@
       "status": "scheduled",
       "hinweis": "",
       "spielort": "Sportplatz Gorknitz",
-      "wettbewerb": "Kreisoberliga",
-      "spielart": "ME"
-    },
-    {
-      "kennung": "031IGIVG38000000VS5489BTVSRD0UH9",
-      "datumISO": "2027-03-28",
-      "wochentag": "So",
-      "uhrzeit": "11:00",
-      "altersklasse": "A-Junioren",
-      "heim": "BSV 68 Sebnitz",
-      "gast": "SpG LSV Gorknitz 61 / SV Chemie Dohna",
-      "ergebnis": "-:-",
-      "status": "scheduled",
-      "hinweis": "",
-      "spielort": "Waldstadion Kunstrasen",
       "wettbewerb": "Kreisoberliga",
       "spielart": "ME"
     },
